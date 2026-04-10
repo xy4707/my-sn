@@ -1,5 +1,6 @@
 import '@/config/style/global.css';
 
+import { Metadata } from 'next';
 import { JetBrains_Mono, Merriweather, Noto_Sans_Mono } from 'next/font/google';
 import { getLocale, setRequestLocale } from 'next-intl/server';
 import NextTopLoader from 'nextjs-toploader';
@@ -35,6 +36,21 @@ const jetbrainsMono = JetBrains_Mono({
   preload: true,
 });
 
+export const metadata: Metadata = {
+  metadataBase: new URL(envConfigs.app_url),
+  applicationName: envConfigs.app_name,
+  title: {
+    default: envConfigs.app_name,
+    template: `%s | ${envConfigs.app_name}`,
+  },
+  description: envConfigs.app_description,
+  icons: {
+    icon: envConfigs.app_favicon,
+    shortcut: '/favicon.ico',
+    apple: envConfigs.app_favicon,
+  },
+};
+
 export default async function RootLayout({
   children,
 }: Readonly<{
@@ -48,6 +64,21 @@ export default async function RootLayout({
 
   // app url
   const appUrl = envConfigs.app_url || '';
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: envConfigs.app_name,
+    url: appUrl,
+    logo: `${appUrl}${envConfigs.app_logo}`,
+  };
+  const websiteSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: envConfigs.app_name,
+    url: appUrl,
+    description: envConfigs.app_description,
+    inLanguage: ['en', 'zh'],
+  };
 
   // ads components
   let adsMetaTags = null;
@@ -111,6 +142,19 @@ export default async function RootLayout({
         <link rel="icon" href={envConfigs.app_favicon} />
         <link rel="alternate icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#0f172a" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
+        />
 
         {/* inject locales */}
         {locales ? (

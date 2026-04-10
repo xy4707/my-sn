@@ -1,27 +1,27 @@
 {
   "metadata": {
     "title": "案例展示",
-    "description": "用 ShipAny 打造的精彩项目"
+    "description": "浏览聊天、图像、视频、音频和创意工具方向的 AI 产品灵感与参考示例。"
   },
   "page": {
     "title": "案例展示",
     "sections": {
       "showcases": {
         "id": "showcases",
-        "title": "用 ShipAny 构建的 AI SaaS 创业项目",
-        "description": "简单、快速、高效。",
+        "title": "AI 产品灵感库",
+        "description": "一个用于观察 AI 产品方向与落地形式的参考画廊。",
         "groups": [
           {
             "name": "all",
-            "title": "所有项目"
+            "title": "全部"
           },
           {
             "name": "ai-chatbot",
-            "title": "AI 聊天机器人"
+            "title": "AI 聊天"
           },
           {
             "name": "ai-image",
-            "title": "AI 图片"
+            "title": "AI 图像"
           },
           {
             "name": "ai-video",
@@ -52,7 +52,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/7.png",
-              "alt": "案例展示"
+              "alt": "ThinkAny 示例"
             },
             "group": "ai-chatbot"
           },
@@ -63,7 +63,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/5.png",
-              "alt": "案例展示"
+              "alt": "HeyBeauty 示例"
             },
             "group": "ai-image"
           },
@@ -74,7 +74,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/1.png",
-              "alt": "案例展示"
+              "alt": "AI Wallpaper 示例"
             },
             "group": "ai-image"
           },
@@ -85,18 +85,18 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/2.png",
-              "alt": "案例展示"
+              "alt": "AI Cover 示例"
             },
             "group": "ai-image"
           },
           {
             "title": "GPTs Works",
-            "description": "GPTs 导航",
+            "description": "GPT 导航目录",
             "url": "https://gpts.works",
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/3.png",
-              "alt": "案例展示"
+              "alt": "GPTs Works 示例"
             },
             "group": "other"
           },
@@ -107,7 +107,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/4.png",
-              "alt": "案例展示"
+              "alt": "Melodisco 示例"
             },
             "group": "ai-music"
           },
@@ -118,7 +118,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/6.png",
-              "alt": "案例展示"
+              "alt": "Pagen 示例"
             },
             "group": "ai-coding"
           },
@@ -129,7 +129,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/8.png",
-              "alt": "案例展示"
+              "alt": "SoraFM 示例"
             },
             "group": "ai-video"
           },
@@ -140,7 +140,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/9.png",
-              "alt": "案例展示"
+              "alt": "PodLM 示例"
             },
             "group": "ai-audio"
           }

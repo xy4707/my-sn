@@ -1,0 +1,161 @@
+{
+    "metadata": {
+        "title": "Happy Horse 图生视频 | 让静态图片快速动起来",
+        "description": "将产品图、海报图和关键视觉素材快速转成有镜头语言的视频草稿，提升内容生产效率。"
+    },
+    "page": {
+        "title": "Happy Horse 图生视频",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "图生视频：让一张图快速拥有镜头感",
+                "description": "上传静态图片后，通过提示词定义运动和氛围，几分钟内得到可用于评审和投放的视频草稿。",
+                "buttons": [
+                    {
+                        "title": "开始图生视频",
+                        "url": "/ai-video-generator?tab=image-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-cn-hero/1200/800",
+                    "alt": "图生视频工作流"
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-cn-bg/1600/900",
+                    "alt": "图生视频背景"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "图生视频能解决什么问题",
+                "description": "把原本静态的设计素材快速变成动态表达，用更低成本完成创意验证。",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-cn-introduce/1200/800",
+                    "alt": "图生视频概览"
+                },
+                "items": [
+                    {
+                        "title": "静态素材快速动效化",
+                        "description": "将 KV、商品图、角色图快速转成短视频片段。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "提示词控制镜头运动",
+                        "description": "用自然语言描述推进、平移、节奏和氛围。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "保持品牌视觉统一",
+                        "description": "围绕同一套素材生成多种方案，同时保持风格一致。",
+                        "icon": "Sparkles"
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "团队为什么选择图生视频",
+                "description": "更快交付初稿，更早对齐创意方向，减少重复制作。",
+                "items": [
+                    {
+                        "title": "降低后期前置成本",
+                        "description": "先产出可讨论版本，再决定是否进入重后期流程。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-cn-benefit-1/1200/900",
+                            "alt": "降低后期成本"
+                        }
+                    },
+                    {
+                        "title": "单图快速出多个方向",
+                        "description": "同一素材可以快速测试不同镜头语言和节奏。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-cn-benefit-2/1200/900",
+                            "alt": "多方向测试"
+                        }
+                    },
+                    {
+                        "title": "跨团队沟通更高效",
+                        "description": "创意、投放、产品团队可基于同一视频草稿快速评审。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-cn-benefit-3/1200/900",
+                            "alt": "跨团队协同"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "图生视频能力清单",
+                "description": "围绕真实生产场景设计，而非仅用于演示。",
+                "items": [
+                    {
+                        "title": "单图生成连续运动",
+                        "description": "从一张图片生成流畅的视频片段。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "提示词定义镜头语言",
+                        "description": "支持描述镜头推进、速度、气氛和画面风格。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "参考素材辅助优化",
+                        "description": "结合提示词反复迭代，提升结果稳定性。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "快速迭代工作流",
+                        "description": "从首版到可用版本的迭代周期明显缩短。",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "图生视频常见问题",
+                "description": "开始前建议先了解这些问题。",
+                "items": [
+                    {
+                        "question": "什么样的图片更适合生成？",
+                        "answer": "主体清晰、对比明确的图片通常更容易得到可控的运动结果。"
+                    },
+                    {
+                        "question": "可以控制镜头运动风格吗？",
+                        "answer": "可以，通过提示词描述推进、平移、环绕、节奏等镜头语言。"
+                    },
+                    {
+                        "question": "适合用于广告素材测试吗？",
+                        "answer": "适合，尤其适合在正式制作前快速验证多个创意方向。"
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "立即生成你的第一条图生视频",
+                "description": "上传一张图，快速产出可评审的动态视频草稿。",
+                "buttons": [
+                    {
+                        "title": "打开图生视频生成器",
+                        "url": "/ai-video-generator?tab=image-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

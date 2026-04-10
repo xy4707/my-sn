@@ -1,15 +1,15 @@
 {
   "metadata": {
     "title": "博客",
-    "description": "阅读我们最新的产品功能、解决方案和更新内容。"
+    "description": "阅读 Happy Horse AI 的产品更新、工作流思路和 AI 视频创作指南。"
   },
   "page": {
-    "title": "ShipAny 博客",
+    "title": "Happy Horse AI 博客",
     "sections": {
       "blog": {
         "id": "blog",
         "title": "博客",
-        "description": "阅读我们最新的产品功能、解决方案和更新内容。"
+        "description": "阅读产品更新、工作流思路和 AI 视频创作指南。"
       }
     }
   },

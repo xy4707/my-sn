@@ -1,0 +1,161 @@
+{
+    "metadata": {
+        "title": "Happy Horse Reference to Video | Keep Style and Motion Consistency",
+        "description": "Use a reference clip to preserve style, rhythm, and camera language while generating new AI video drafts."
+    },
+    "page": {
+        "title": "Happy Horse Reference to Video",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "Reference to Video for Consistent Outputs",
+                "description": "Guide generation with an existing clip so your new videos stay aligned in pacing, tone, and visual language.",
+                "buttons": [
+                    {
+                        "title": "Start Reference Workflow",
+                        "url": "/ai-video-generator?tab=video-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-hero/1200/800",
+                    "alt": "Reference to video workflow"
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-bg/1600/900",
+                    "alt": "Reference workflow background"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "What reference-guided generation helps with",
+                "description": "Build coherent video sets by anchoring new generations to existing style and motion cues.",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-introduce/1200/800",
+                    "alt": "Reference workflow overview"
+                },
+                "items": [
+                    {
+                        "title": "Preserve visual language",
+                        "description": "Carry over scene rhythm, framing style, and motion direction from source clips.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Reduce randomness",
+                        "description": "Anchor model behavior to references for more predictable outputs.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Scale multi-video campaigns",
+                        "description": "Create batches of videos with a consistent brand and narrative style.",
+                        "icon": "Sparkles"
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "Why teams rely on references",
+                "description": "Consistency is critical when shipping series content across channels.",
+                "items": [
+                    {
+                        "title": "Stronger brand consistency",
+                        "description": "Keep visual identity stable across multiple videos.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-benefit-1/1200/900",
+                            "alt": "Brand consistency"
+                        }
+                    },
+                    {
+                        "title": "Faster revision cycles",
+                        "description": "Iterate from a known baseline instead of regenerating from zero.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-benefit-2/1200/900",
+                            "alt": "Faster revisions"
+                        }
+                    },
+                    {
+                        "title": "Higher approval rates",
+                        "description": "Stakeholders can review outputs that stay closer to the approved style.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-benefit-3/1200/900",
+                            "alt": "Higher approval rates"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "Reference-to-video feature set",
+                "description": "Designed for style continuity and production reliability.",
+                "items": [
+                    {
+                        "title": "Reference clip input",
+                        "description": "Upload source footage to guide generation behavior.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Style and motion retention",
+                        "description": "Maintain visual tone and movement language across outputs.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Prompt + reference control",
+                        "description": "Combine creative direction from prompts with visual grounding from clips.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Campaign-ready consistency",
+                        "description": "Generate multiple assets that feel part of one system.",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "Reference workflow FAQ",
+                "description": "Common questions for first-time usage.",
+                "items": [
+                    {
+                        "question": "Do I need a high-quality source clip?",
+                        "answer": "Clear and stable source clips usually produce better consistency in generated outputs."
+                    },
+                    {
+                        "question": "Can prompts still change the result?",
+                        "answer": "Yes. Prompts define intent, while references keep style and motion anchored."
+                    },
+                    {
+                        "question": "Is this useful for episodic content?",
+                        "answer": "Yes. It is effective for maintaining continuity across series and campaign assets."
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "Generate with reference-driven consistency",
+                "description": "Upload a source clip and create aligned video variants for your next campaign.",
+                "buttons": [
+                    {
+                        "title": "Open Reference Generator",
+                        "url": "/ai-video-generator?tab=video-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

@@ -1,15 +1,15 @@
 {
   "metadata": {
     "title": "Blog",
-    "description": "Read latest product features, solutions, and updates."
+    "description": "Read product updates, workflow ideas, and AI video creation guides from Happy Horse AI."
   },
   "page": {
-    "title": "ShipAny Blog",
+    "title": "Happy Horse AI Blog",
     "sections": {
       "blog": {
         "id": "blog",
         "title": "Blog",
-        "description": "Read latest product features, solutions, and updates."
+        "description": "Read product updates, workflow ideas, and AI video creation guides."
       }
     }
   },

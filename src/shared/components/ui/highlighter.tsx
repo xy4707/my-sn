@@ -25,6 +25,7 @@ interface HighlighterProps {
   padding?: number
   multiline?: boolean
   isView?: boolean
+  className?: string;
 }
 
 export function Highlighter({
@@ -37,6 +38,7 @@ export function Highlighter({
   padding = 2,
   multiline = true,
   isView = false,
+  className,
 }: HighlighterProps) {
   const elementRef = useRef<HTMLSpanElement>(null)
   const annotationRef = useRef<RoughAnnotation | null>(null)
@@ -47,7 +49,7 @@ export function Highlighter({
   })
 
   // If isView is false, always show. If isView is true, wait for inView
-  const shouldShow = !isView || isInView
+  const shouldShow = !isView && isInView
 
   useEffect(() => {
     if (!shouldShow) return
@@ -66,7 +68,7 @@ export function Highlighter({
     }
 
     const annotation = annotate(element, annotationConfig)
-
+    
     annotationRef.current = annotation
     annotationRef.current.show()
 
@@ -96,7 +98,7 @@ export function Highlighter({
   ])
 
   return (
-    <span ref={elementRef} className="relative inline-block bg-transparent">
+    <span ref={elementRef} className={`relative inline-block bg-transparent ${className || ''}`}>
       {children}
     </span>
   )

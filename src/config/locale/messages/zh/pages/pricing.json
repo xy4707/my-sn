@@ -1,25 +1,25 @@
 {
   "metadata": {
     "title": "价格",
-    "description": "选择方案，立即开始"
+    "description": "选择适合创作者、团队和持续视频生产场景的 Happy Horse AI 方案。"
   },
   "page": {
-    "title": "ShipAny 价格表",
+    "title": "Happy Horse AI 价格方案",
     "sections": {
       "pricing": {
         "id": "pricing",
         "title": "价格",
-        "description": "获取 ShipAny 的全部功能，极速交付你的 AI SaaS 创业项目。",
+        "description": "根据生成频率、团队协作需求和发布节奏，选择更适合你的方案。",
         "groups": [
           {
             "name": "one-time",
-            "title": "按次付费"
+            "title": "积分包"
           },
           {
             "name": "monthly",
             "title": "包月",
             "is_featured": true,
-            "label": "立省15%"
+            "label": "省 15%"
           },
           {
             "name": "yearly",
@@ -29,16 +29,14 @@
         "items": [
           {
             "title": "入门版",
-            "description": "开启你的第一个 SaaS 创业项目。",
+            "description": "适合测试灵感和生成第一版视频草稿。",
             "features_title": "包含",
             "features": [
-              "100 积分，有效期 1 个月",
-              "NextJS 项目模板",
-              "SEO 友好结构",
-              "支持 Stripe 支付",
-              "Supabase 数据存储",
-              "Google Oauth & 一键登录",
-              "多语言（i18n）支持"
+              "100 积分，可用于短视频生成",
+              "文生视频工作流",
+              "图生视频工作流",
+              "基础提示词预设",
+              "邮件支持"
             ],
             "interval": "one-time",
             "amount": 9900,
@@ -49,39 +47,36 @@
               {
                 "currency": "CNY",
                 "amount": 69900,
-                "price": "¥699",
-                "original_price": "¥1399",
+                "price": "￥699",
+                "original_price": "￥1399",
                 "payment_providers": ["stripe"]
               }
             ],
             "unit": "",
             "is_featured": false,
-            "tip": "一次付费，畅享无限项目部署！",
+            "tip": "一次购买，需要时再使用积分。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择入门版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "starter",
-            "product_name": "ShipAny 模板入门版",
+            "product_name": "Happy Horse AI 入门积分包",
             "credits": 100,
             "valid_days": 30,
             "group": "one-time"
           },
           {
-            "title": "标准版",
-            "description": "快速交付你的 SaaS 创业项目。",
+            "title": "创作者版",
+            "description": "适合稳定输出内容和高频迭代的创作者。",
             "label": "热门",
-            "features_title": "包含入门版功能，此外",
+            "features_title": "包含入门版能力，此外",
             "features": [
-              "200 积分，有效期 3 个月",
-              "支持 Vercel 或 Cloudflare 部署",
-              "自动生成隐私政策&服务条款",
-              "集成 Google Analytics",
-              "集成 Google Search Console",
-              "Discord 技术社区",
-              "首个上线项目技术支持",
-              "终身免费更新"
+              "200 积分，适合持续生成",
+              "参考视频生成工作流",
+              "优先生成队列",
+              "账单管理面板",
+              "邮件支持"
             ],
             "interval": "one-time",
             "amount": 19900,
@@ -92,37 +87,35 @@
               {
                 "currency": "CNY",
                 "amount": 139900,
-                "price": "¥1399",
-                "original_price": "¥1999",
+                "price": "￥1399",
+                "original_price": "￥1999",
                 "payment_providers": ["stripe"]
               }
             ],
             "unit": "",
             "is_featured": true,
-            "tip": "一次付费，畅享无限项目部署！",
+            "tip": "更适合每周持续发布内容的创作者。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择创作者版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "standard",
-            "product_name": "ShipAny 模板标准版",
+            "product_name": "Happy Horse AI 创作者积分包",
             "credits": 200,
             "valid_days": 90,
             "group": "one-time"
           },
           {
-            "title": "高级版",
-            "description": "交付任意 AI SaaS 创业项目。",
-            "features_title": "包含标准版功能，此外",
+            "title": "团队版",
+            "description": "适合需要更高产能和协作能力的团队。",
+            "features_title": "包含创作者版能力，此外",
             "features": [
-              "300 积分，有效期 1 年",
-              "内置 AI 业务功能",
-              "用户中心",
-              "积分系统",
-              "为你的 SaaS 售卖 API",
-              "后台管理系统",
-              "优先技术支持"
+              "300 积分，适合更大输出量",
+              "后台管理与使用可见性",
+              "更适合团队协作的工作流",
+              "优先支持",
+              "更长积分有效期"
             ],
             "interval": "one-time",
             "amount": 29900,
@@ -133,37 +126,35 @@
               {
                 "currency": "CNY",
                 "amount": 199900,
-                "price": "¥1999",
-                "original_price": "¥2799",
+                "price": "￥1999",
+                "original_price": "￥2799",
                 "payment_providers": ["stripe", "creem"]
               }
             ],
             "unit": "",
             "is_featured": false,
-            "tip": "一次付费，畅享无限项目部署！",
+            "tip": "适合长期生产和多人审核场景。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择团队版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "premium",
-            "product_name": "ShipAny 模板高级版",
+            "product_name": "Happy Horse AI 团队积分包",
             "credits": 300,
             "valid_days": 365,
             "group": "one-time"
           },
           {
             "title": "入门版",
-            "description": "开启你的第一个 SaaS 创业项目。",
+            "description": "适合轻量级月度创作需求。",
             "features_title": "包含",
             "features": [
-              "100 积分，有效期 1 个月",
-              "NextJS 项目模板",
-              "SEO 友好结构",
-              "支持 Stripe 支付",
-              "Supabase 数据存储",
-              "Google Oauth & 一键登录",
-              "多语言（i18n）支持"
+              "每月 100 积分",
+              "文生视频工作流",
+              "图生视频工作流",
+              "基础提示词预设",
+              "邮件支持"
             ],
             "interval": "month",
             "amount": 8900,
@@ -172,33 +163,30 @@
             "original_price": "$99",
             "unit": "/ 月",
             "is_featured": false,
-            "tip": "按月付费，畅享无限项目部署！",
+            "tip": "适合个人创作者轻量使用。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择入门版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "starter-monthly",
-            "product_name": "ShipAny 模板入门版包月",
+            "product_name": "Happy Horse AI 入门版包月",
             "credits": 100,
             "valid_days": 30,
             "group": "monthly",
             "plan_name": "入门版"
           },
           {
-            "title": "标准版",
-            "description": "快速交付你的 SaaS 创业项目。",
+            "title": "创作者版",
+            "description": "适合高频短视频生产与持续迭代。",
             "label": "热门",
-            "features_title": "包含入门版功能，此外",
+            "features_title": "包含入门版能力，此外",
             "features": [
-              "200 积分，有效期 1 个月",
-              "支持 Vercel 或 Cloudflare 部署",
-              "自动生成隐私政策&服务条款",
-              "集成 Google Analytics",
-              "集成 Google Search Console",
-              "Discord 技术社区",
-              "首个上线项目技术支持",
-              "终身免费更新"
+              "每月 200 积分",
+              "参考视频生成工作流",
+              "优先生成队列",
+              "账单管理面板",
+              "邮件支持"
             ],
             "interval": "month",
             "amount": 16900,
@@ -207,31 +195,29 @@
             "original_price": "$199",
             "unit": "/ 月",
             "is_featured": true,
-            "tip": "按月付费，极速上线你的 SaaS 项目。",
+            "tip": "适合每周持续更新内容的团队或个人。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择创作者版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "standard-monthly",
-            "product_name": "ShipAny 模板标准版包月",
+            "product_name": "Happy Horse AI 创作者版包月",
             "credits": 200,
             "valid_days": 30,
             "group": "monthly",
-            "plan_name": "标准版"
+            "plan_name": "创作者版"
           },
           {
-            "title": "高级版",
-            "description": "交付任意 AI SaaS 创业项目。",
-            "features_title": "包含标准版功能，此外",
+            "title": "团队版",
+            "description": "适合有更高产出目标的团队。",
+            "features_title": "包含创作者版能力，此外",
             "features": [
-              "300 积分，有效期 1 个月",
-              "内置 AI 业务功能",
-              "用户中心",
-              "积分系统",
-              "为你的 SaaS 售卖 API",
-              "后台管理系统",
-              "优先技术支持"
+              "每月 300 积分",
+              "后台管理工具",
+              "更适合团队协作的工作流",
+              "优先支持",
+              "更强的生产能力"
             ],
             "interval": "month",
             "amount": 24900,
@@ -240,31 +226,29 @@
             "original_price": "$299",
             "unit": "/ 月",
             "is_featured": false,
-            "tip": "按月付费，助你交付任何 AI SaaS 项目。",
+            "tip": "适合持续输出和多人协作。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择团队版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "premium-monthly",
-            "product_name": "ShipAny 模板高级版包月",
+            "product_name": "Happy Horse AI 团队版包月",
             "credits": 300,
             "valid_days": 30,
             "group": "monthly",
-            "plan_name": "高级版"
+            "plan_name": "团队版"
           },
           {
             "title": "入门版",
-            "description": "开启你的第一个 SaaS 创业项目。",
+            "description": "适合个人创作者长期使用并节省成本。",
             "features_title": "包含",
             "features": [
-              "100 积分，有效期 1 年",
-              "NextJS 项目模板",
-              "SEO 友好结构",
-              "支持 Stripe 支付",
-              "Supabase 数据存储",
-              "Google Oauth & 一键登录",
-              "多语言（i18n）支持"
+              "每年 1200 积分",
+              "文生视频工作流",
+              "图生视频工作流",
+              "基础提示词预设",
+              "邮件支持"
             ],
             "interval": "year",
             "amount": 82800,
@@ -273,33 +257,30 @@
             "original_price": "$89",
             "unit": "/ 月",
             "is_featured": false,
-            "tip": "按年付费，畅享无限项目部署！",
+            "tip": "稳定使用时更划算。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择入门版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "starter-yearly",
-            "product_name": "ShipAny 模板入门版包年",
+            "product_name": "Happy Horse AI 入门版包年",
             "credits": 1200,
             "valid_days": 365,
             "group": "yearly",
             "plan_name": "入门版"
           },
           {
-            "title": "标准版",
-            "description": "快速交付你的 SaaS 创业项目。",
+            "title": "创作者版",
+            "description": "适合持续发布内容的创作者和小团队。",
             "label": "热门",
-            "features_title": "包含入门版功能，此外",
+            "features_title": "包含入门版能力，此外",
             "features": [
-              "200 积分，有效期 1 年",
-              "支持 Vercel 或 Cloudflare 部署",
-              "自动生成隐私政策&服务条款",
-              "集成 Google Analytics",
-              "集成 Google Search Console",
-              "Discord 技术社区",
-              "首个上线项目技术支持",
-              "终身免费更新"
+              "每年 2400 积分",
+              "参考视频生成工作流",
+              "优先生成队列",
+              "账单管理面板",
+              "邮件支持"
             ],
             "interval": "year",
             "amount": 154800,
@@ -308,31 +289,29 @@
             "original_price": "$169",
             "unit": "/ 月",
             "is_featured": true,
-            "tip": "按年付费，极速上线你的 SaaS 项目。",
+            "tip": "适合需要持续运营的发布节奏。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择创作者版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "standard-yearly",
-            "product_name": "ShipAny 模板标准版包年",
+            "product_name": "Happy Horse AI 创作者版包年",
             "credits": 2400,
             "valid_days": 365,
             "group": "yearly",
-            "plan_name": "标准版"
+            "plan_name": "创作者版"
           },
           {
-            "title": "高级版",
-            "description": "交付任意 AI SaaS 创业项目。",
-            "features_title": "包含标准版功能，此外",
+            "title": "团队版",
+            "description": "适合高频出片和规模化制作团队。",
+            "features_title": "包含创作者版能力，此外",
             "features": [
-              "300 积分，有效期 1 年",
-              "内置 AI 业务功能",
-              "用户中心",
-              "积分系统",
-              "为你的 SaaS 售卖 API",
-              "后台管理系统",
-              "优先技术支持"
+              "每年 3600 积分",
+              "后台管理工具",
+              "更适合团队协作的工作流",
+              "优先支持",
+              "更灵活的长期产能"
             ],
             "interval": "year",
             "amount": 226800,
@@ -341,18 +320,18 @@
             "original_price": "$249",
             "unit": "/ 月",
             "is_featured": false,
-            "tip": "按年付费，助你交付任何 AI SaaS 项目。",
+            "tip": "适合长期稳定生产的创意团队。",
             "button": {
-              "title": "获取 ShipAny",
+              "title": "选择团队版",
               "url": "/#pricing",
               "icon": "RiFlashlightFill"
             },
             "product_id": "premium-yearly",
-            "product_name": "ShipAny 模板高级版包年",
+            "product_name": "Happy Horse AI 团队版包年",
             "credits": 3600,
             "valid_days": 365,
             "group": "yearly",
-            "plan_name": "高级版"
+            "plan_name": "团队版"
           }
         ]
       }

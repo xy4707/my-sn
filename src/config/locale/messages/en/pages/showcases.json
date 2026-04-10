@@ -1,15 +1,15 @@
 {
   "metadata": {
     "title": "Showcases",
-    "description": "Awesome projects built with ShipAny"
+    "description": "Browse AI product inspiration and reference examples across chat, image, video, audio, and creative tools."
   },
   "page": {
     "title": "Showcases",
     "sections": {
       "showcases": {
         "id": "showcases",
-        "title": "AI SaaS Startups built with ShipAny",
-        "description": "Easy to use and fast to ship.",
+        "title": "AI product inspiration",
+        "description": "A reference gallery of creative AI products and launch ideas.",
         "groups": [
           {
             "name": "all",
@@ -52,7 +52,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/7.png",
-              "alt": "showcases"
+              "alt": "ThinkAny showcase"
             },
             "group": "ai-chatbot"
           },
@@ -63,7 +63,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/5.png",
-              "alt": "showcases"
+              "alt": "HeyBeauty showcase"
             },
             "group": "ai-image"
           },
@@ -74,7 +74,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/1.png",
-              "alt": "showcases"
+              "alt": "AI Wallpaper showcase"
             },
             "group": "ai-image"
           },
@@ -85,18 +85,18 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/2.png",
-              "alt": "showcases"
+              "alt": "AI Cover showcase"
             },
             "group": "ai-image"
           },
           {
             "title": "GPTs Works",
-            "description": "GPTs Directory",
+            "description": "GPT Directory",
             "url": "https://gpts.works",
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/3.png",
-              "alt": "showcases"
+              "alt": "GPTs Works showcase"
             },
             "group": "other"
           },
@@ -107,7 +107,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/4.png",
-              "alt": "showcases"
+              "alt": "Melodisco showcase"
             },
             "group": "ai-music"
           },
@@ -118,7 +118,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/6.png",
-              "alt": "showcases"
+              "alt": "Pagen showcase"
             },
             "group": "ai-coding"
           },
@@ -129,7 +129,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/8.png",
-              "alt": "showcases"
+              "alt": "SoraFM showcase"
             },
             "group": "ai-video"
           },
@@ -140,7 +140,7 @@
             "target": "_blank",
             "image": {
               "src": "/imgs/cases/9.png",
-              "alt": "showcases"
+              "alt": "PodLM showcase"
             },
             "group": "ai-audio"
           }

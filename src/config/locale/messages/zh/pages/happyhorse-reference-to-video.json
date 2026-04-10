@@ -1,0 +1,161 @@
+{
+    "metadata": {
+        "title": "Happy Horse 参考视频生成 | 保持风格与镜头一致性",
+        "description": "通过参考片段约束生成方向，在扩展新内容时保持节奏、风格和镜头语言的统一。"
+    },
+    "page": {
+        "title": "Happy Horse 参考视频生成",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "参考视频生成：先对齐风格，再扩展内容",
+                "description": "上传参考视频后，模型会围绕已有镜头语言和画面节奏生成新内容，更适合连续系列创作。",
+                "buttons": [
+                    {
+                        "title": "开始参考视频生成",
+                        "url": "/ai-video-generator?tab=video-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-cn-hero/1200/800",
+                    "alt": "参考视频生成流程"
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-cn-bg/1600/900",
+                    "alt": "参考视频生成背景"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "参考视频工作流的价值",
+                "description": "在批量制作内容时，参考片段可以显著提升结果一致性和可控性。",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-reference-cn-introduce/1200/800",
+                    "alt": "参考工作流概览"
+                },
+                "items": [
+                    {
+                        "title": "保留原有镜头语言",
+                        "description": "继承节奏、构图和运动风格，减少画风漂移。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "降低生成随机性",
+                        "description": "在提示词之外增加视觉锚点，让结果更可预测。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "适合系列内容扩展",
+                        "description": "围绕同一风格持续生成多条视频素材。",
+                        "icon": "Sparkles"
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "为什么团队偏好参考视频模式",
+                "description": "对于品牌内容和连续叙事，一致性通常比单条效果更重要。",
+                "items": [
+                    {
+                        "title": "品牌表达更统一",
+                        "description": "在多个输出中保持稳定视觉气质，减少风格偏差。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-cn-benefit-1/1200/900",
+                            "alt": "品牌一致性"
+                        }
+                    },
+                    {
+                        "title": "迭代效率更高",
+                        "description": "基于参考片段优化，而不是每轮都从零生成。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-cn-benefit-2/1200/900",
+                            "alt": "迭代效率"
+                        }
+                    },
+                    {
+                        "title": "评审通过率更好",
+                        "description": "输出更接近已确认方向，沟通和审批更顺畅。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-reference-cn-benefit-3/1200/900",
+                            "alt": "评审通过率"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "参考视频生成功能",
+                "description": "聚焦风格连续性和生产稳定性。",
+                "items": [
+                    {
+                        "title": "参考片段输入",
+                        "description": "上传已有视频作为风格与节奏锚点。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "风格与运动保留",
+                        "description": "保持画面气质和镜头运动逻辑。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "提示词 + 参考协同控制",
+                        "description": "提示词负责创意方向，参考片段负责稳定输出。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "批量内容一致性",
+                        "description": "适合活动、系列、专题内容的统一生产。",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "参考视频常见问题",
+                "description": "首次使用前建议了解这些问题。",
+                "items": [
+                    {
+                        "question": "参考视频清晰度会影响结果吗？",
+                        "answer": "会。主体清晰、运动稳定的参考片段通常更容易得到一致输出。"
+                    },
+                    {
+                        "question": "有参考视频后还能改创意吗？",
+                        "answer": "可以。提示词仍可定义新内容，参考片段用于约束风格和节奏。"
+                    },
+                    {
+                        "question": "适合做系列内容吗？",
+                        "answer": "非常适合，尤其是需要保持统一视觉叙事的多条视频生产场景。"
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "用参考片段生成更稳定的视频内容",
+                "description": "上传一段参考视频，快速产出风格一致的多版本视频草稿。",
+                "buttons": [
+                    {
+                        "title": "打开参考视频生成器",
+                        "url": "/ai-video-generator?tab=video-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

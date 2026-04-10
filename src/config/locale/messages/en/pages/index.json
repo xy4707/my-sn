@@ -1,29 +1,55 @@
 {
+  "metadata": {
+    "title": "Happy Horse AI - Generate Cinematic AI Videos from Text, Images, and Reference Clips",
+    "description": "Happy Horse AI helps creators turn prompts, images, and reference footage into cinematic AI videos with a fast multilingual workflow.",
+    "keywords": "AI video generator,text to video,image to video,reference to video,cinematic AI video,Happy Horse AI"
+  },
   "page": {
     "show_sections": [
       "hero",
-      "logos",
       "introduce",
       "benefits",
       "usage",
       "features",
-      "stats",
-      "testimonials",
       "faq",
       "cta"
     ],
     "sections": {
       "hero": {
         "id": "hero",
-        "title": "Ship AI Startups in hours, not days",
-        "highlight_text": "in hours",
-        "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups.<br/>Ship Fast with a variety of templates and components.",
-        "announcement": {
-          "badge": "New",
-          "title": "🎉 ShipAny Template Two",
-          "url": "/pricing"
+        "title": "Happy Horse AI",
+        "highlight_text": "Generate cinematic AI videos from one prompt",
+        "description": "Build polished video drafts in minutes with text-to-video, image-to-video, and reference-driven workflows designed for creators, marketers, and product teams.",
+        "mode_tabs": [
+          {
+            "title": "Text to Video",
+            "value": "text"
+          },
+          {
+            "title": "Image to Video",
+            "value": "image"
+          },
+          {
+            "title": "Reference to Video",
+            "value": "reference",
+            "badge": "NEW"
+          }
+        ],
+        "prompt_box": {
+          "placeholder": "Try: A moonlit alley with rain reflections, slow dolly forward, cinematic contrast",
+          "text_placeholder": "Try: A moonlit alley with rain reflections, slow dolly forward, cinematic contrast",
+          "image_placeholder": "Describe the motion, camera movement, and visual mood for this image",
+          "reference_placeholder": "Describe the elements that should be preserved from the source clip",
+          "image_upload_title": "Upload source image",
+          "reference_upload_title": "Upload reference video",
+          "button_title": "Start Creating"
         },
-        "tip": "🎁 Special offer for the first 1000 users",
+        "announcement": {
+          "title": "Explore plans for creators and teams",
+          "url": "/pricing",
+          "target": "_self"
+        },
+        "tip": "Fast setup, multilingual workflow, creator-friendly output",
         "buttons": [
           {
             "title": "Get Started",
@@ -33,119 +59,55 @@
             "variant": "default"
           },
           {
-            "title": "Read Document",
+            "title": "Read Docs",
             "icon": "BookOpenText",
             "url": "/docs",
-            "target": "_blank",
+            "target": "_self",
             "variant": "outline"
           }
         ],
-        "show_avatars": true,
-        "avatars_tip": "999+ users are using ShipAny",
-        "show_award": false,
-        "image": {
-          "src": "/imgs/features/admin.png",
-          "alt": "hero",
-          "width": 1200,
-          "height": 800
-        },
-        "image_invert": {
-          "src": "/imgs/features/admin-dark.png",
-          "alt": "hero",
-          "width": 1200,
-          "height": 800
-        },
-        "background_image": {
-          "src": "/imgs/bg/tree.jpg",
-          "alt": "hero"
+        "background_video": {
+          "src": "https://r2.veo3ai.io/intro/Veo-Cover-202508.mp4",
+          "poster": "https://picsum.photos/seed/happyhorse-hero/1600/900",
+          "preload": "metadata"
         }
-      },
-      "logos": {
-        "id": "logos",
-        "title": "ShipAny is built on the shoulders of giants",
-        "items": [
-          {
-            "title": "Next.js",
-            "image": {
-              "src": "/imgs/logos/nextjs.svg",
-              "alt": "Next.js"
-            }
-          },
-          {
-            "title": "React",
-            "image": {
-              "src": "/imgs/logos/react.svg",
-              "alt": "React"
-            }
-          },
-          {
-            "title": "TailwindCSS",
-            "image": {
-              "src": "/imgs/logos/tailwindcss.svg",
-              "alt": "TailwindCSS"
-            }
-          },
-          {
-            "title": "Shadcn/UI",
-            "image": {
-              "src": "/imgs/logos/shadcn.svg",
-              "alt": "Shadcn/UI"
-            }
-          },
-          {
-            "title": "Vercel",
-            "image": {
-              "src": "/imgs/logos/vercel.svg",
-              "alt": "Vercel"
-            }
-          }
-        ]
       },
       "introduce": {
         "block": "features-list",
         "id": "introduce",
-        "title": "What is ShipAny",
-        "label": "Introduce",
-        "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups, including templates, components, and documentation.",
+        "title": "What is Happy Horse AI",
+        "label": "Overview",
+        "description": "Happy Horse AI is an AI video generation product that helps you move from idea to shareable clip without wrestling with multiple disconnected tools.",
         "image": {
-          "src": "/imgs/features/landing-page.png",
-          "alt": "introduce"
+          "src": "https://picsum.photos/seed/happyhorse-overview/1200/900",
+          "alt": "Happy Horse AI overview"
         },
         "items": [
           {
-            "title": "Ready-to-use Templates",
-            "description": "Choose from dozens of production-ready AI SaaS templates to quickly start your project.",
-            "icon": "RiNextjsFill",
+            "title": "One workflow for three inputs",
+            "description": "Switch between prompt-based creation, image animation, and reference-guided generation from a single interface.",
+            "icon": "RiStackLine",
             "image": {
-              "src": "/imgs/features/1.png",
-              "alt": "introduce"
+              "src": "https://picsum.photos/seed/happyhorse-mode-1/900/700",
+              "alt": "Text to video workflow"
             }
           },
           {
-            "title": "Infrastructure Setup",
-            "description": "Get instant access to scalable infrastructure with best practices built-in.",
-            "icon": "RiDatabase2Line",
+            "title": "Creator-friendly motion control",
+            "description": "Describe pacing, camera movement, and scene energy in plain language to shape the final result faster.",
+            "icon": "RiMovie2Line",
             "image": {
-              "src": "/imgs/features/2.png",
-              "alt": "introduce"
+              "src": "https://picsum.photos/seed/happyhorse-mode-2/900/700",
+              "alt": "Motion control interface"
             }
           },
           {
-            "title": "Quick Deployment",
-            "description": "Deploy your AI SaaS application to production in hours, not days.",
-            "icon": "RiCloudyFill",
+            "title": "Built for iterative production",
+            "description": "Go from concept to draft, then refine with new prompts and references instead of starting over each time.",
+            "icon": "RiRefreshLine",
             "image": {
-              "src": "/imgs/features/3.png",
-              "alt": "introduce"
-            }
-          },
-          {
-            "title": "AI Integration",
-            "description": "Integrate AI into your project with ease using our built-in AI SDK.",
-            "icon": "RiRobot2Line",
-            "image": {
-              "src": "/imgs/features/4.png",
-              "alt": "introduce"
+              "src": "https://picsum.photos/seed/happyhorse-mode-3/900/700",
+              "alt": "Iteration workflow"
             }
           }
         ],
@@ -154,35 +116,35 @@
       "benefits": {
         "block": "features-accordion",
         "id": "benefits",
-        "title": "Why Choose ShipAny",
+        "title": "Why creators choose Happy Horse AI",
         "label": "Benefits",
-        "description": "Get everything you need to launch your AI startup - from ready-to-use templates to technical support.",
+        "description": "Ship faster with a workflow tuned for speed, visual consistency, and simple collaboration.",
         "items": [
           {
-            "title": "Complete Framework",
-            "description": "Built on Next.js with authentication, payments, and AI integration - everything works out of the box.",
-            "icon": "RiNextjsFill",
+            "title": "Faster concept-to-video cycles",
+            "description": "Draft scenes in minutes, compare variations quickly, and keep momentum during creative reviews.",
+            "icon": "RiFlashlightLine",
             "image": {
-              "src": "/imgs/features/user-billing.png",
-              "alt": "benefits"
+              "src": "https://picsum.photos/seed/happyhorse-benefit-1/1200/900",
+              "alt": "Fast creation workflow"
             }
           },
           {
-            "title": "Rich Templates Library",
-            "description": "Choose from various AI SaaS templates to kickstart your project - chatbots, image generation, and more.",
-            "icon": "RiClapperboardAiLine",
+            "title": "More visual consistency",
+            "description": "Use images and reference clips to keep motion language, style, and framing aligned across multiple outputs.",
+            "icon": "RiFocus2Line",
             "image": {
-              "src": "/imgs/features/admin-settings.png",
-              "alt": "benefits"
+              "src": "https://picsum.photos/seed/happyhorse-benefit-2/1200/900",
+              "alt": "Consistent visual style"
             }
           },
           {
-            "title": "Technical Guidance",
-            "description": "Get dedicated support and join our developer community to ensure your successful launch.",
-            "icon": "RiCodeFill",
+            "title": "Multilingual production support",
+            "description": "Operate your product and landing pages in English and Chinese while keeping the same product narrative.",
+            "icon": "RiGlobalLine",
             "image": {
-              "src": "/imgs/features/landing-page.png",
-              "alt": "benefits"
+              "src": "https://picsum.photos/seed/happyhorse-benefit-3/1200/900",
+              "alt": "Multilingual experience"
             }
           }
         ]
@@ -190,45 +152,45 @@
       "usage": {
         "block": "features-step",
         "id": "usage",
-        "title": "How to Launch with ShipAny",
-        "description": "Get your AI SaaS startup running in three simple steps:",
+        "title": "How Happy Horse AI works",
+        "description": "Create polished AI video drafts in four simple steps.",
         "image": {
-          "src": "/imgs/features/1.png",
-          "alt": "usage"
+          "src": "https://picsum.photos/seed/happyhorse-usage/1200/900",
+          "alt": "How Happy Horse AI works"
         },
         "image_position": "left",
         "text_align": "center",
         "items": [
           {
-            "title": "Get ShipAny",
-            "description": "Buy ShipAny with a one-time payment. Check your email for the code and documentation.",
+            "title": "Choose your input mode",
+            "description": "Start with a prompt, an image, or a reference video based on the material you already have.",
             "image": {
-              "src": "/imgs/features/5.png",
-              "alt": "usage"
+              "src": "https://picsum.photos/seed/happyhorse-step-1/900/700",
+              "alt": "Choose input mode"
             }
           },
           {
-            "title": "Start Your Project",
-            "description": "Read the documentation and clone the code of ShipAny. Start building your AI SaaS startup.",
+            "title": "Describe the motion and mood",
+            "description": "Set the camera behavior, pacing, style, and shot direction in natural language.",
             "image": {
-              "src": "/imgs/features/6.png",
-              "alt": "usage"
+              "src": "https://picsum.photos/seed/happyhorse-step-2/900/700",
+              "alt": "Describe motion and mood"
             }
           },
           {
-            "title": "Customize Your Project",
-            "description": "Modify the template with your data and contents. Specific AI functionality needs.",
+            "title": "Generate and compare drafts",
+            "description": "Review the first pass, compare visual directions, and identify the strongest concept quickly.",
             "image": {
-              "src": "/imgs/features/7.png",
-              "alt": "usage"
+              "src": "https://picsum.photos/seed/happyhorse-step-3/900/700",
+              "alt": "Compare generated drafts"
             }
           },
           {
-            "title": "Deploy to Production",
-            "description": "Deploy your project to production with a few steps and start serving customers immediately.",
+            "title": "Refine for delivery",
+            "description": "Use new prompts and references to polish scenes until they are ready to share or publish.",
             "image": {
-              "src": "/imgs/features/8.png",
-              "alt": "usage"
+              "src": "https://picsum.photos/seed/happyhorse-step-4/900/700",
+              "alt": "Refine final video"
             }
           }
         ],
@@ -236,187 +198,91 @@
       },
       "features": {
         "id": "features",
-        "title": "Key Features of ShipAny",
-        "description": "Everything you need to launch your AI SaaS startup quickly and efficiently.",
+        "title": "Core product features",
+        "description": "Everything needed to move from brief to visually consistent AI video output.",
         "items": [
           {
-            "title": "Next.js Boilerplate",
-            "description": "Production-ready Next.js templates with SEO-friendly structure and i18n support.",
-            "icon": "RiNextjsFill"
+            "title": "Text-to-video generation",
+            "description": "Turn a short prompt into a cinematic first draft with controllable scene direction.",
+            "icon": "RiChat3Line"
           },
           {
-            "title": "Authentication & Payments",
-            "description": "Integrated Google OAuth, one-tap login, and Stripe payment processing.",
-            "icon": "RiKey2Fill"
+            "title": "Image-to-video animation",
+            "description": "Animate still images with motion prompts, camera moves, and style-aware transitions.",
+            "icon": "RiImageCircleLine"
           },
           {
-            "title": "Data Infrastructure",
-            "description": "Built-in Supabase integration for reliable and scalable data storage.",
-            "icon": "RiDatabase2Line"
+            "title": "Reference-driven consistency",
+            "description": "Keep style and scene language aligned by using existing footage as a creative anchor.",
+            "icon": "RiClapperboardLine"
           },
           {
-            "title": "One-Click Deployment",
-            "description": "Seamless deployment to Vercel or Cloudflare with automated setup.",
-            "icon": "RiCloudy2Fill"
+            "title": "SEO-ready multilingual site structure",
+            "description": "Support English and Chinese content with canonical, alternate language, and sitemap coverage.",
+            "icon": "RiGlobalLine"
           },
           {
-            "title": "Business Analytics",
-            "description": "Integrated Google Analytics and Search Console for tracking growth.",
-            "icon": "RiBarChart2Line"
+            "title": "Conversion-focused product pages",
+            "description": "Guide visitors from discovery to pricing and sign-up with cleaner navigation and focused calls to action.",
+            "icon": "RiCursorLine"
           },
           {
-            "title": "AI-Ready Infrastructure",
-            "description": "Pre-configured AI integration with built-in credits system and API sales.",
-            "icon": "RiRobot2Line"
-          }
-        ]
-      },
-      "stats": {
-        "id": "stats",
-        "title": "People Love ShipAny",
-        "description": "for it's easy to use and fast to ship.",
-        "items": [
-          {
-            "title": "999+",
-            "description": "Customers"
-          },
-          {
-            "title": "200+",
-            "description": "Blocks"
-          },
-          {
-            "title": "50+",
-            "description": "Templates"
-          }
-        ],
-        "className": "bg-muted"
-      },
-      "testimonials": {
-        "id": "testimonials",
-        "title": "What Users Say About ShipAny",
-        "description": "Hear from developers and founders who launched their AI startups with ShipAny.",
-        "items": [
-          {
-            "name": "David Chen",
-            "role": "Founder of AIWallpaper.shop",
-            "quote": "ShipAny saved us months of development time. We launched our AI wallpaper business in just 2 days and got our first paying customer within a week!",
-            "image": {
-              "src": "/imgs/avatars/1.png",
-              "alt": "david"
-            }
-          },
-          {
-            "name": "Rachel Kim",
-            "role": "CTO at HeyBeauty.ai",
-            "quote": "The pre-built AI infrastructure is a game-changer. We didn't have to worry about architecture - just focused on our AI beauty tech and went live fast.",
-            "image": {
-              "src": "/imgs/avatars/2.png",
-              "alt": "rachel"
-            }
-          },
-          {
-            "name": "Marcus Thompson",
-            "role": "Solo Developer",
-            "quote": "As a solo developer, ShipAny gave me everything I needed - auth, payments, AI integration, and beautiful UI. Launched my SaaS in a weekend!",
-            "image": {
-              "src": "/imgs/avatars/3.png",
-              "alt": "marcus"
-            }
-          },
-          {
-            "name": "Sofia Garcia",
-            "role": "CEO of Melodisco",
-            "quote": "The templates are production-ready and highly customizable. We built our AI music platform in hours instead of months. Incredible time-to-market!",
-            "image": {
-              "src": "/imgs/avatars/4.png",
-              "alt": "sofia"
-            }
-          },
-          {
-            "name": "James Wilson",
-            "role": "Tech Lead at GPTs.works",
-            "quote": "ShipAny's infrastructure is rock-solid. We scaled from 0 to 10k users without touching the backend. Best investment for our AI startup.",
-            "image": {
-              "src": "/imgs/avatars/5.png",
-              "alt": "james"
-            }
-          },
-          {
-            "name": "Anna Zhang",
-            "role": "Startup Founder",
-            "quote": "From idea to launch in 3 days! ShipAny's templates and deployment tools made it possible to test our AI business concept incredibly fast.",
-            "image": {
-              "src": "/imgs/avatars/6.png",
-              "alt": "anna"
-            }
+            "title": "Scalable content publishing",
+            "description": "Extend the site with blog, docs, and legal content that is easier for search engines to understand.",
+            "icon": "RiFileList3Line"
           }
         ]
       },
       "faq": {
         "id": "faq",
-        "title": "Frequently Asked Questions About ShipAny",
-        "description": "Have another question? Contact us on Discord or by email.",
+        "title": "Frequently asked questions",
+        "description": "Need more detail? Explore the docs or contact the team.",
         "items": [
           {
-            "question": "What exactly is ShipAny and how does it work?",
-            "answer": "ShipAny is a comprehensive NextJS boilerplate designed specifically for building AI SaaS startups. It provides ready-to-use templates, infrastructure setup, and deployment tools that help you launch your AI business in hours instead of days."
+            "question": "What can I create with Happy Horse AI?",
+            "answer": "You can create cinematic video drafts from text prompts, animate still images, or guide generation with a reference clip to preserve style and motion direction."
           },
           {
-            "question": "Do I need advanced technical skills to use ShipAny?",
-            "answer": "While basic programming knowledge is helpful, ShipAny is designed to be developer-friendly. Our templates and documentation make it easy to get started, even if you're not an expert in AI or cloud infrastructure."
+            "question": "Who is Happy Horse AI built for?",
+            "answer": "It is designed for creators, marketers, product teams, and studios that want a faster way to prototype or produce short-form visual content."
           },
           {
-            "question": "What types of AI SaaS can I build with ShipAny?",
-            "answer": "ShipAny supports a wide range of AI applications, from content generation to data analysis tools. Our templates cover popular use cases like AI chatbots, content generators, image processing apps, and more."
+            "question": "Why use reference-to-video workflows?",
+            "answer": "Reference workflows help maintain consistency across outputs by anchoring the generation to existing footage, visual rhythm, or scene language."
           },
           {
-            "question": "How long does it typically take to launch with ShipAny?",
-            "answer": "With ShipAny, you can have a working prototype in hours and a production-ready application in hours. Our one-click deployment and pre-configured infrastructure significantly reduce the traditional months-long development cycle."
+            "question": "Does the site support multilingual SEO?",
+            "answer": "Yes. The project now includes multilingual metadata, alternate language links, a dynamic sitemap, and cleaner page copy for English and Chinese search visibility."
           },
           {
-            "question": "What's included in the ShipAny infrastructure?",
-            "answer": "ShipAny provides a complete infrastructure stack including authentication, database setup, API integration, payment processing, and scalable cloud deployment. Everything is pre-configured following industry best practices."
+            "question": "Can I customize the product further?",
+            "answer": "Yes. The codebase supports additional landing pages, product content, and feature-level customization as your positioning evolves."
           },
           {
-            "question": "Can I customize the templates to match my brand?",
-            "answer": "Absolutely! All ShipAny templates are fully customizable. You can modify the design, features, and functionality to match your brand identity and specific business requirements while maintaining the robust underlying infrastructure."
+            "question": "Where should new users start?",
+            "answer": "Start on the pricing page to review plans, then sign in to begin creating your first AI video workflow."
           }
         ]
       },
       "cta": {
         "id": "cta",
-        "title": "Ship your first AI SaaS Startup",
-        "description": "Start from here, ship with ShipAny.",
+        "title": "Create your next AI video workflow",
+        "description": "Move from idea to polished draft with a cleaner product story and a faster creation flow.",
         "buttons": [
           {
-            "title": "Get ShipAny",
-            "url": "https://shipany.ai",
-            "target": "_blank",
+            "title": "View Pricing",
+            "url": "/pricing",
+            "target": "_self",
             "icon": "Zap"
           },
           {
-            "title": "Read Document",
+            "title": "Read Docs",
             "url": "/docs",
-            "target": "_blank",
+            "target": "_self",
             "variant": "outline",
             "icon": "BookOpenText"
           }
         ],
-        "className": "bg-muted"
-      },
-      "subscribe": {
-        "id": "subscribe",
-        "title": "Subscribe to our newsletter",
-        "description": "Get the latest news and updates from ShipAny.",
-        "submit": {
-          "input": {
-            "placeholder": "Enter your email"
-          },
-          "button": {
-            "title": "Subscribe"
-          },
-          "action": "/api/subscribe"
-        },
         "className": "bg-muted"
       }
     }

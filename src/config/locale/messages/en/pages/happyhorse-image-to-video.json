@@ -1,0 +1,161 @@
+{
+    "metadata": {
+        "title": "Happy Horse Image to Video | Animate Stills into Cinematic Clips",
+        "description": "Turn product shots, portraits, and key visuals into motion-rich video drafts with camera movement and style control."
+    },
+    "page": {
+        "title": "Happy Horse Image to Video",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "Image to Video for Fast Creative Iteration",
+                "description": "Upload one image, define motion and mood, and generate cinematic drafts for social, product, and campaign content.",
+                "buttons": [
+                    {
+                        "title": "Start Image to Video",
+                        "url": "/ai-video-generator?tab=image-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-hero/1200/800",
+                    "alt": "Image to video workflow"
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-bg/1600/900",
+                    "alt": "Image to video background"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "What image-to-video unlocks",
+                "description": "Go from static design assets to motion-ready clips without rebuilding scenes from scratch.",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-image-introduce/1200/800",
+                    "alt": "Image to video overview"
+                },
+                "items": [
+                    {
+                        "title": "Animate marketing visuals",
+                        "description": "Transform key visuals and product shots into short videos for ads and landing pages.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Control movement with prompts",
+                        "description": "Describe camera push, pan, speed, and mood in natural language.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Keep style consistency",
+                        "description": "Maintain brand look while generating multiple variants for testing.",
+                        "icon": "Sparkles"
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "Why teams use this workflow",
+                "description": "Faster iterations, lower production overhead, and clearer creative direction.",
+                "items": [
+                    {
+                        "title": "Reduce editing overhead",
+                        "description": "Produce first-pass motion drafts before committing to full post-production.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-benefit-1/1200/900",
+                            "alt": "Reduce editing overhead"
+                        }
+                    },
+                    {
+                        "title": "Ship variants quickly",
+                        "description": "Generate multiple motion styles from one image to compare creative directions.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-benefit-2/1200/900",
+                            "alt": "Generate variants"
+                        }
+                    },
+                    {
+                        "title": "Improve cross-team collaboration",
+                        "description": "Creative, marketing, and product teams can review visual intent earlier.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-image-benefit-3/1200/900",
+                            "alt": "Cross-team collaboration"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "Image-to-video feature set",
+                "description": "Built for practical production workflows, not just demos.",
+                "items": [
+                    {
+                        "title": "Single-image motion generation",
+                        "description": "Create smooth movement from one still frame.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Prompt-based camera direction",
+                        "description": "Guide lens movement, pace, and cinematic style with text prompts.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Reference-aware enhancement",
+                        "description": "Improve outputs by combining visual guidance with prompt refinement.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Fast draft-to-iteration loop",
+                        "description": "Move from first output to improved variant in minutes.",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "Image to video FAQ",
+                "description": "Key questions before you start.",
+                "items": [
+                    {
+                        "question": "What images work best?",
+                        "answer": "High-contrast images with clear subjects usually produce more controllable motion results."
+                    },
+                    {
+                        "question": "Can I direct the camera style?",
+                        "answer": "Yes. You can describe push-in, pan, orbit, speed, and mood through prompts."
+                    },
+                    {
+                        "question": "Is this suitable for ad creatives?",
+                        "answer": "Yes. It is useful for quickly testing multiple creative variants before full production."
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "Create your first image-to-video draft",
+                "description": "Upload a still image and turn it into a motion concept in minutes.",
+                "buttons": [
+                    {
+                        "title": "Open Generator",
+                        "url": "/ai-video-generator?tab=image-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

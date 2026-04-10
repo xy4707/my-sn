@@ -1,0 +1,163 @@
+{
+    "metadata": {
+        "title": "Happy Horse Text to Video | Generate Cinematic Drafts from Prompts",
+        "description": "Create text-to-video drafts in minutes with controllable camera motion, pacing, and visual mood."
+    },
+    "page": {
+        "title": "Happy Horse Text to Video",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "Text to Video for Fast Concept-to-Draft Cycles",
+                "description": "Turn one prompt into cinematic first drafts and iterate quickly for marketing, product storytelling, and creator workflows.",
+                "buttons": [
+                    {
+                        "title": "Start Text to Video",
+                        "url": "/ai-video-generator?tab=text-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-hero/1200/800",
+                    "alt": "Text to video workflow",
+                    "width": 1200,
+                    "height": 800
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-bg/1600/900",
+                    "alt": "Text to video background"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "What text-to-video helps you do",
+                "description": "Move from creative brief to visual draft without waiting for full production cycles.",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-introduce/1200/800",
+                    "alt": "Text to video introduction"
+                },
+                "items": [
+                    {
+                        "title": "Generate first drafts quickly",
+                        "description": "Translate ideas into visual output in minutes.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Control camera language",
+                        "description": "Use prompts to define movement, tempo, and framing intent.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Accelerate creative reviews",
+                        "description": "Compare multiple visual directions before committing to production.",
+                        "icon": "Sparkles"
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "Why teams adopt text-first generation",
+                "description": "It shortens iteration loops while preserving creative control.",
+                "items": [
+                    {
+                        "title": "Faster ideation cycles",
+                        "description": "Create multiple concepts from one brief and shortlist stronger options.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-benefit-1/1200/900",
+                            "alt": "Faster ideation"
+                        }
+                    },
+                    {
+                        "title": "Lower pre-production cost",
+                        "description": "Validate direction before investing in expensive downstream editing.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-benefit-2/1200/900",
+                            "alt": "Lower production cost"
+                        }
+                    },
+                    {
+                        "title": "Better cross-functional alignment",
+                        "description": "Creative, product, and marketing teams can review the same visual draft quickly.",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-benefit-3/1200/900",
+                            "alt": "Team alignment"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "Text-to-video feature set",
+                "description": "Everything needed for practical prompt-to-video production.",
+                "items": [
+                    {
+                        "title": "Prompt-driven generation",
+                        "description": "Start from a text brief and generate visual drafts quickly.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Camera and pacing control",
+                        "description": "Guide movement, shot behavior, and rhythm through prompt structure.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Iteration-friendly workflow",
+                        "description": "Regenerate and refine outputs with small prompt changes.",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "Production-oriented output",
+                        "description": "Useful for campaign concepts, launch visuals, and content prototyping.",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "Text to video FAQ",
+                "description": "Common questions before your first run.",
+                "items": [
+                    {
+                        "question": "How detailed should prompts be?",
+                        "answer": "Start with clear subject, camera movement, and mood, then add detail during iteration."
+                    },
+                    {
+                        "question": "Can I generate multiple styles from one idea?",
+                        "answer": "Yes. Keep the core subject and change camera tone, pacing, or lighting terms across runs."
+                    },
+                    {
+                        "question": "Is this useful for non-video teams?",
+                        "answer": "Yes. It helps product and marketing teams test narrative direction before full production."
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "Create your first prompt-based video draft",
+                "description": "Start from text and generate a cinematic concept in minutes.",
+                "buttons": [
+                    {
+                        "title": "Open Generator",
+                        "url": "/ai-video-generator?tab=text-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

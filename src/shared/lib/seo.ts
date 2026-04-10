@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { envConfigs } from '@/config';
@@ -20,7 +21,7 @@ export function getMetadata(
     params,
   }: {
     params: Promise<{ locale: string }>;
-  }) {
+  }): Promise<Metadata> {
     const { locale } = await params;
     setRequestLocale(locale);
 
@@ -73,7 +74,14 @@ export function getMetadata(
       appName = envConfigs.app_name || '';
     }
 
+    const enPath = options.canonicalUrl || '/';
+    const normalizedEnPath = enPath.startsWith('/') ? enPath : `/${enPath}`;
+    const normalizedZhPath =
+      normalizedEnPath === '/' ? '/zh' : `/zh${normalizedEnPath}`;
+
     return {
+      metadataBase: new URL(envConfigs.app_url),
+      applicationName: appName,
       title:
         passedMetadata.title ||
         translatedMetadata.title ||
@@ -88,6 +96,11 @@ export function getMetadata(
         defaultMetadata.keywords,
       alternates: {
         canonical: canonicalUrl,
+        languages: {
+          en: `${envConfigs.app_url}${normalizedEnPath}`,
+          zh: `${envConfigs.app_url}${normalizedZhPath}`,
+          'x-default': `${envConfigs.app_url}${normalizedEnPath}`,
+        },
       },
 
       openGraph: {
@@ -112,6 +125,7 @@ export function getMetadata(
         index: options.noIndex ? false : true,
         follow: options.noIndex ? false : true,
       },
+      category: 'AI video generation',
     };
   };
 }

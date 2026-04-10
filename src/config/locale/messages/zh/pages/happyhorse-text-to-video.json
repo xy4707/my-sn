@@ -1,0 +1,189 @@
+{
+    "metadata": {
+        "title": "HappyHorse 视频生成器 | 文字生成视频 AI 平台",
+        "description": "使用 HappyHorse 将文字快速生成高质量视频，支持多风格与多比例输出，是创作者常用的 AI 视频生成工具。"
+    },
+    "page": {
+        "title": "HappyHorse 文字生成视频",
+        "show_sections": [
+            "hero",
+            "introduce",
+            "benefits",
+            "features",
+            "faq",
+            "cta"
+        ],
+        "sections": {
+            "hero": {
+                "id": "hero",
+                "title": "HappyHorse 视频生成：一段文字，直出电影感视频",
+                "description": "输入创意文案，即可用 HappyHorse 完成文字生成视频，适用于营销短片、产品演示、社媒内容与品牌故事创作。",
+                "buttons": [
+                    {
+                        "title": "立即开始生成",
+                        "url": "/ai-video-generator?tab=text-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-to-video-hero/1200/800",
+                    "alt": "hero",
+                    "width": 1200,
+                    "height": 800
+                },
+                "background_image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-to-video-bg/1600/900",
+                    "alt": "background"
+                }
+            },
+            "introduce": {
+                "block": "features-list",
+                "id": "introduce",
+                "title": "什么是 HappyHorse 文字生成视频",
+                "description": "HappyHorse 是面向创作者与品牌团队的 AI 视频生成平台，可将文本提示词直接转化为连贯、清晰、可用的视频内容。",
+                "image": {
+                    "src": "https://picsum.photos/seed/happyhorse-text-to-video-introduce/1200/800",
+                    "alt": "introduce"
+                },
+                "items": [
+                    {
+                        "title": "HappyHorse 视频生成引擎",
+                        "description": "基于先进模型能力，快速输出稳定画面与自然运动镜头。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-0/800/600",
+                            "alt": "HappyHorse 视频生成引擎"
+                        }
+                    },
+                    {
+                        "title": "文字生成视频流程",
+                        "description": "输入主题、风格、镜头描述后，一键生成可直接发布的视频素材。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-1/800/600",
+                            "alt": "文字生成视频流程"
+                        }
+                    },
+                    {
+                        "title": "高质量 AI 视频输出",
+                        "description": "支持高清晰度与多比例，满足抖音、快手、B站、YouTube 等平台需求。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-2/800/600",
+                            "alt": "高质量 AI 视频输出"
+                        }
+                    },
+                    {
+                        "title": "多场景视频创作",
+                        "description": "覆盖电商推广、教育讲解、产品发布、创意短片等常见业务场景。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-3/800/600",
+                            "alt": "多场景视频创作"
+                        }
+                    }
+                ],
+                "className": "bg-muted"
+            },
+            "benefits": {
+                "block": "features-accordion",
+                "id": "benefits",
+                "title": "选择 HappyHorse 视频生成的理由",
+                "description": "从创意到成片更高效，帮助你缩短制作周期并提升内容产出能力。",
+                "items": [
+                    {
+                        "title": "速度更快",
+                        "description": "无需复杂后期，几分钟内即可完成从文本到视频的首版输出。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-10/800/600",
+                            "alt": "速度更快"
+                        }
+                    },
+                    {
+                        "title": "质量更稳",
+                        "description": "角色与动作更连贯，适合品牌视频与长期内容系列制作。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-11/800/600",
+                            "alt": "质量更稳"
+                        }
+                    },
+                    {
+                        "title": "门槛更低",
+                        "description": "无需专业剪辑基础，团队成员都能快速上手并批量生成内容。",
+                        "icon": "Sparkles",
+                        "image": {
+                            "src": "https://picsum.photos/seed/happyhorse-text-to-video-item-12/800/600",
+                            "alt": "门槛更低"
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "id": "features",
+                "title": "核心功能",
+                "description": "围绕 happyhorse 视频生成需求打造的一站式 AI 视频工作台。",
+                "items": [
+                    {
+                        "title": "提示词驱动生成",
+                        "description": "通过自然语言精确描述场景、镜头、风格与节奏。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "多风格视频输出",
+                        "description": "支持电影感、动画感、产品展示等多种视觉风格。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "多比例适配",
+                        "description": "可生成适配横版、竖版、方版的视频内容。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "创作效率提升",
+                        "description": "减少拍摄与剪辑成本，提升视频生产效率与更新频率。",
+                        "icon": "Sparkles"
+                    },
+                    {
+                        "title": "SEO友好内容方向",
+                        "description": "围绕“happyhorse 视频生成”“文字生成视频”等主题组织页面内容。",
+                        "icon": "Sparkles"
+                    }
+                ]
+            },
+            "faq": {
+                "id": "faq",
+                "title": "FAQ",
+                "description": "关于 HappyHorse 文字生成视频的常见问题。",
+                "items": [
+                    {
+                        "question": "HappyHorse 支持哪些视频类型？",
+                        "answer": "支持营销短视频、产品演示、社媒内容、创意叙事等多种类型，适合个人与团队创作。"
+                    },
+                    {
+                        "question": "文字生成视频需要专业剪辑经验吗？",
+                        "answer": "不需要。你只需输入清晰提示词，系统即可自动生成视频，后续可继续迭代优化。"
+                    },
+                    {
+                        "question": "HappyHorse 视频生成适合做SEO内容吗？",
+                        "answer": "适合。你可以围绕关键词创建专题页与视频示例，提升自然搜索覆盖与内容转化。"
+                    }
+                ]
+            },
+            "cta": {
+                "id": "cta",
+                "title": "立即体验 HappyHorse 文字生成视频",
+                "description": "从一个想法开始，几分钟生成可发布视频，持续放大你的内容产能。",
+                "buttons": [
+                    {
+                        "title": "免费开始",
+                        "url": "/ai-video-generator?tab=text-to-video",
+                        "icon": "Zap"
+                    }
+                ],
+                "className": "bg-muted"
+            }
+        }
+    }
+}

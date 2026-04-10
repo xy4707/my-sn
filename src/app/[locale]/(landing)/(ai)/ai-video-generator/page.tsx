@@ -26,14 +26,6 @@ export default async function AiVideoGeneratorPage({
   // build page sections
   const page: DynamicPage = {
     sections: {
-      hero: {
-        title: t.raw('page.title'),
-        description: t.raw('page.description'),
-        background_image: {
-          src: '/imgs/bg/tree.jpg',
-          alt: 'hero background',
-        },
-      },
       generator: {
         component: <VideoGenerator srOnlyTitle={t.raw('generator.title')} />,
       },

@@ -1,19 +1,25 @@
-# ShipAny Template Two
+# Happy Horse AI
+
+Happy Horse AI is a multilingual Next.js application for generating cinematic AI videos from text prompts, images, and reference clips.
 
 ## Getting Started
 
-read [ShipAny Document](https://shipany.ai/docs/quick-start) to start your AI SaaS project.
+1. Install dependencies with `pnpm install`
+2. Configure environment variables from `.env.example`
+3. Start local development with `pnpm dev`
 
-## Buy Templates
+## Scripts
 
-check [ShipAny Templates](https://shipany.ai/templates) to buy Business Templates.
+- `pnpm dev` runs the development server
+- `pnpm build` builds the production bundle
+- `pnpm lint` runs ESLint checks
+- `pnpm format` formats the codebase
 
-## Feedback
+## Launch Checklist
 
-submit your feedbacks on [Github Issues](https://github.com/shipanyai/shipany-template-two/issues)
+Before going live, make sure you update:
 
-## LICENSE
-
-!!! Please do not publicly release ShipAny's Code. Illegal use will be prosecuted
-
-[ShipAny LICENSE](./LICENSE)
+- `NEXT_PUBLIC_APP_URL`
+- `NEXT_PUBLIC_APP_NAME`
+- `NEXT_PUBLIC_APP_DESCRIPTION`
+- assets in `public/logo.png`, `public/favicon.ico`, and `public/preview.png`

@@ -2,10 +2,10 @@
   "sidebar": {
     "header": {
       "brand": {
-        "title": "ShipAny Chat",
+        "title": "Happy Horse AI Chat",
         "logo": {
           "src": "/logo.png",
-          "alt": "ShipAny Chat"
+          "alt": "Happy Horse AI Chat"
         },
         "url": "/chat"
       },
@@ -59,26 +59,8 @@
             "target": "_blank"
           },
           {
-            "title": "GitHub",
-            "url": "https://github.com/your-app-name",
-            "icon": "Github",
-            "target": "_blank"
-          },
-          {
-            "title": "推特",
-            "url": "https://twitter.com/your-app-name",
-            "icon": "RiTwitterXFill",
-            "target": "_blank"
-          },
-          {
-            "title": "Discord",
-            "url": "https://discord.gg/your-app-name",
-            "icon": "RiDiscordFill",
-            "target": "_blank"
-          },
-          {
             "title": "邮箱",
-            "url": "mailto:support@your-domain.com",
+            "url": "mailto:support@happyhorse.ai",
             "icon": "Mail",
             "target": "_blank"
           }
@@ -101,17 +83,17 @@
     }
   },
   "generator": {
-    "title": "今天有什么可以帮到你？",
-    "input_placeholder": "你可以问我任何问题"
+    "title": "今天我可以帮你做什么？",
+    "input_placeholder": "你可以直接向我提问"
   },
   "history": {
     "title": "历史对话",
-    "description": "查看你之前的对话。",
-    "empty": "暂无对话记录。",
-    "error": "加载对话列表失败。",
+    "description": "查看并重新打开你之前的对话。",
+    "empty": "还没有对话记录。",
+    "error": "加载对话失败。",
     "retry": "重试",
     "signin": "登录后可查看历史对话。",
-    "summary": "正在显示第 {from}-{to} 条，共 {total} 条",
+    "summary": "当前显示 {from}-{to}，共 {total} 条",
     "perPage": "每页",
     "prev": "上一页",
     "next": "下一页",
